@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<a href="https://umairali.me">
+<a href="https://eeumairali.github.io/">
 <img src="./header.svg" alt="Umair Ali - Precision Cattle Monitoring" width="800" />
 </a>
 
@@ -40,13 +40,14 @@ I'm a **Python developer**, **machine learning engineer**, and **online programm
 
 I teach **Python, data science, and machine learning online** — from **kids and absolute beginners** to advanced students preparing for research and industry. By day I ship Python systems and tutor; by night I fight the **occlusion problem** in animal tracking.
 
-🔎 *Looking for an online Python tutor, ML mentor, or coding teacher for kids and beginners? That's me — [reach out](mailto:eeumairali@gmail.com).*
+🔎 *Looking for an online Python tutor, ML mentor, or coding teacher for kids and beginners? That's me — see [Umair Code Lab](https://umaircodelab.com/), or [reach out](mailto:eeumairali@gmail.com).*
 
 > *"Use AI as an accelerant — not a replacement for understanding."* — my teaching philosophy
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/umairali.me-2E8B57?style=for-the-badge&logo=safari&logoColor=white)](https://umairali.me)
+[![Umair Code Lab](https://img.shields.io/badge/Umair_Code_Lab-1D4ED8?style=for-the-badge&logo=python&logoColor=white)](https://umaircodelab.com/)
+[![Research profile](https://img.shields.io/badge/Research_profile-2E8B57?style=for-the-badge&logo=safari&logoColor=white)](https://eeumairali.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eeumairali/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eeumairali@gmail.com)
 
@@ -144,7 +145,9 @@ I offer **online programming tutoring** over Zoom for all levels:
 
 Structured curriculum: Python → data visualization → ML fundamentals → time-series forecasting → clustering, with hands-on projects. Available on **Preply** and privately.
 
-📩 **Book a session:** [eeumairali@gmail.com](mailto:eeumairali@gmail.com)
+🧪 **Try it first:** [Umair Code Lab](https://umaircodelab.com/) is the site I built for my lessons. Some of its labs are [free to open without an account](https://umaircodelab.com/free-labs/).
+
+📩 **Book a session:** [ask for a free trial lesson](https://umaircodelab.com/free-trial/) or write to [eeumairali@gmail.com](mailto:eeumairali@gmail.com)
 
 </details>
 
